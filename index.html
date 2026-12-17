@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificates</title>
+  <meta name="description" content="Certificates, courses and qualifications, sortable by date and field.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#list">Skip to the list</a>
+
+  <header class="top">
+    <a class="mark" href="#top" id="mark" aria-label="Back to top">AK</a>
+    <nav id="links" aria-label="Profile links"></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1 id="name">Certificates</h1>
+      <p class="role" id="role"></p>
+      <p class="intro" id="intro"></p>
+    </section>
+
+    <section class="scope" aria-labelledby="scope-title">
+      <div class="scope-head">
+        <h2 id="scope-title">When each one was earned</h2>
+        <p id="scope-sub"></p>
+      </div>
+      <div class="channels" id="channels"></div>
+    </section>
+
+    <section class="index" id="list" aria-label="All certificates">
+      <div class="controls" role="search">
+        <label class="field grow">
+          <span class="sr">Search certificates</span>
+          <input id="q" type="search" placeholder="Search title, issuer or skill" autocomplete="off">
+        </label>
+        <label class="field">
+          <span class="sr">Field</span>
+          <select id="field"></select>
+        </label>
+        <label class="field">
+          <span class="sr">Sort</span>
+          <select id="sort">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="title">Title A to Z</option>
+          </select>
+        </label>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div id="entries"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p id="foot-note">To add a certificate, edit <code>certificates.json</code> or run <code>scripts/add_cert.py</code>.</p>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="m-title">
+    <button class="close" id="m-close" type="button">Close</button>
+    <div class="m-grid">
+      <div class="m-view"><img id="m-img" alt=""></div>
+      <div class="m-info">
+        <p class="m-field" id="m-field"></p>
+        <h2 id="m-title"></h2>
+        <p class="m-issuer" id="m-issuer"></p>
+        <dl id="m-facts"></dl>
+        <p id="m-desc" class="m-desc"></p>
+        <ul class="tags" id="m-tags"></ul>
+        <a class="dl" id="m-dl" href="#" download>Download original</a>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="nojs">This page needs JavaScript to list the certificates. They are also listed in the README.</p></noscript>
+  <script src="assets/app.js"></script>
+</body>
+</html>

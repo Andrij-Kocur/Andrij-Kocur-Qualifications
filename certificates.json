@@ -1,0 +1,436 @@
+{
+  "profile": {
+    "name": "Andrij Kocur",
+    "role": "Electronic engineer working in industrial automation",
+    "intro": "Degrees, vendor training and short courses, collected in one place. Newest first.",
+    "links": {
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    }
+  },
+  "categories": [
+    {
+      "id": "engineering",
+      "label": "Engineering",
+      "color": "#f5c542"
+    },
+    {
+      "id": "plc",
+      "label": "PLC & Automation",
+      "color": "#4cd6a8"
+    },
+    {
+      "id": "software",
+      "label": "Software",
+      "color": "#6aa9ff"
+    },
+    {
+      "id": "azure",
+      "label": "Azure & Cloud",
+      "color": "#20c4ff"
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "color": "#ff7eb6"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "rau-factorytalk-view-me-panelview-plus",
+      "title": "FactoryTalk View ME and PanelView Plus Programming (CCV204A)",
+      "issuer": "Rockwell Automation University, School of Technology",
+      "date": "2026-01-29",
+      "category": "plc",
+      "tags": [
+        "Rockwell",
+        "FactoryTalk",
+        "HMI",
+        "PanelView"
+      ],
+      "image": "assets/certs/rau-factorytalk-view-me-panelview-plus.jpg",
+      "file": "assets/certs/rau-factorytalk-view-me-panelview-plus.pdf",
+      "description": "Customer training on building HMI applications for PanelView Plus terminals with FactoryTalk View ME."
+    },
+    {
+      "id": "rau-si-visualization-capability",
+      "title": "SI Visualization Capability",
+      "issuer": "Rockwell Automation University, School of Sales",
+      "date": "2026-01-27",
+      "category": "plc",
+      "tags": [
+        "Rockwell",
+        "HMI",
+        "Visualization"
+      ],
+      "image": "assets/certs/rau-si-visualization-capability.jpg",
+      "file": "assets/certs/rau-si-visualization-capability.pdf",
+      "description": "Capability assessment covering Rockwell visualization and HMI offerings."
+    },
+    {
+      "id": "rau-control-capability-assessment",
+      "title": "Control Capability Assessment",
+      "issuer": "Rockwell Automation University, School of Sales",
+      "date": "2026-01-25",
+      "category": "plc",
+      "tags": [
+        "Rockwell",
+        "PLC",
+        "Control"
+      ],
+      "image": "assets/certs/rau-control-capability-assessment.jpg",
+      "file": "assets/certs/rau-control-capability-assessment.pdf",
+      "description": "Capability assessment covering Rockwell control platforms."
+    },
+    {
+      "id": "siemens-tia-organization-blocks",
+      "title": "TIA Portal: Organization Blocks",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-31",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "PLC"
+      ],
+      "image": "assets/certs/siemens-tia-organization-blocks.jpg",
+      "file": "assets/certs/siemens-tia-organization-blocks.pdf",
+      "duration": "0:55 h",
+      "description": "Organization block types, interrupt processing, process image partitions, and startup and time-delay interrupt OBs."
+    },
+    {
+      "id": "siemens-tia-plc-tags",
+      "title": "TIA Portal: PLC Tags",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-31",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "PLC"
+      ],
+      "image": "assets/certs/siemens-tia-plc-tags.jpg",
+      "file": "assets/certs/siemens-tia-plc-tags.pdf",
+      "duration": "0:45 h",
+      "description": "PLC tags and memory areas, addressing, elementary data types, constants, and monitoring and modifying tags."
+    },
+    {
+      "id": "siemens-tia-functions-function-blocks",
+      "title": "TIA Portal: Functions and Function Blocks",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-31",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "PLC"
+      ],
+      "image": "assets/certs/siemens-tia-functions-function-blocks.jpg",
+      "file": "assets/certs/siemens-tia-functions-function-blocks.pdf",
+      "duration": "1:15 h",
+      "description": "Parameterizable blocks, block declaration, temporary and static tags, and structured programming."
+    },
+    {
+      "id": "siemens-simatic-plc-basics",
+      "title": "SIMATIC: Basics for Programming PLCs",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-18",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "SIMATIC",
+        "PLC",
+        "Ladder"
+      ],
+      "image": "assets/certs/siemens-simatic-plc-basics.jpg",
+      "file": "assets/certs/siemens-simatic-plc-basics.pdf",
+      "duration": "1:30 h",
+      "description": "Introduction to PLC programming, data types, the PLC programming concept, Ladder Diagram and Function Block Diagram basics."
+    },
+    {
+      "id": "siemens-tia-program-blocks",
+      "title": "TIA Portal: Program Blocks",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-17",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "PLC"
+      ],
+      "image": "assets/certs/siemens-tia-program-blocks.jpg",
+      "file": "assets/certs/siemens-tia-program-blocks.pdf",
+      "duration": "0:50 h",
+      "description": "Structured programming, creating blocks, block properties and calls, uploading blocks, and the S7-1500 storage concept."
+    },
+    {
+      "id": "siemens-wincc-unified-manual-modernization-v20",
+      "title": "WinCC Unified: Manual Modernization & Optimization (V20)",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-16",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "WinCC Unified",
+        "HMI"
+      ],
+      "image": "assets/certs/siemens-wincc-unified-manual-modernization-v20.jpg",
+      "file": "assets/certs/siemens-wincc-unified-manual-modernization-v20.pdf",
+      "duration": "2:15 h",
+      "description": "Manual HMI modernization: runtime settings, faceplates, alarms, scripts, recipes, logs, user administration and screen management."
+    },
+    {
+      "id": "siemens-wincc-unified-modernization-process-v20",
+      "title": "WinCC Unified: Modernization Process (V20)",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-16",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "WinCC Unified",
+        "HMI"
+      ],
+      "image": "assets/certs/siemens-wincc-unified-modernization-process-v20.jpg",
+      "file": "assets/certs/siemens-wincc-unified-modernization-process-v20.pdf",
+      "duration": "0:45 h",
+      "description": "Analysis, preparation and tool-based modernization of existing HMI projects."
+    },
+    {
+      "id": "siemens-tia-safety-basics",
+      "title": "TIA Safety: Basics",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-12-16",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "Safety"
+      ],
+      "image": "assets/certs/siemens-tia-safety-basics.jpg",
+      "file": "assets/certs/siemens-tia-safety-basics.pdf",
+      "duration": "0:20 h",
+      "description": "Fundamentals of TIA Safety, safety system design and mechanisms, and SIMATIC failsafe controllers."
+    },
+    {
+      "id": "siemens-wincc-unified-intro-v20",
+      "title": "WinCC Unified: Introduction and General Notes (V20)",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-11-26",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "WinCC Unified",
+        "HMI"
+      ],
+      "image": "assets/certs/siemens-wincc-unified-intro-v20.jpg",
+      "file": "assets/certs/siemens-wincc-unified-intro-v20.pdf",
+      "duration": "0:17 h",
+      "description": "Introduction to WinCC Unified and the modernization approach."
+    },
+    {
+      "id": "siemens-wincc-intro-tia-portal-hmi",
+      "title": "WinCC: Introduction to TIA Portal and HMI",
+      "issuer": "Siemens SITRAIN",
+      "date": "2025-11-26",
+      "category": "plc",
+      "tags": [
+        "Siemens",
+        "TIA Portal",
+        "WinCC",
+        "HMI"
+      ],
+      "image": "assets/certs/siemens-wincc-intro-tia-portal-hmi.jpg",
+      "file": "assets/certs/siemens-wincc-intro-tia-portal-hmi.pdf",
+      "duration": "0:16 h",
+      "description": "Overview of STEP 7, WinCC and Startdrive engineering tools and the TIA Portal interface."
+    },
+    {
+      "id": "beng-electronic-engineering",
+      "title": "BEng Electronic Engineering",
+      "issuer": "University of Pretoria",
+      "date": "2025-05-20",
+      "category": "engineering",
+      "tags": [
+        "Degree",
+        "Electronics",
+        "Embedded"
+      ],
+      "image": "assets/certs/beng-electronic-engineering.jpg",
+      "file": "assets/certs/beng-electronic-engineering.jpg",
+      "description": "Bachelor of Engineering in Electronic Engineering, conferred 20 May 2025 (requirements completed 30 Nov 2024)."
+    },
+    {
+      "id": "feko-2018-fundamentals",
+      "title": "FEKO 2018 Electromagnetic Simulation: Fundamentals",
+      "issuer": "Altair University",
+      "date": "2019-07-30",
+      "category": "engineering",
+      "tags": [
+        "FEKO",
+        "Antenna design",
+        "Simulation"
+      ],
+      "image": "assets/certs/feko-2018-fundamentals.jpg",
+      "file": "assets/certs/feko-2018-fundamentals.pdf",
+      "credentialId": "KbrGN9Ql8B",
+      "description": "Fundamentals examination for electromagnetic and antenna simulation in FEKO."
+    },
+    {
+      "id": "mpa-microsoft-project",
+      "title": "Microsoft Project Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-05",
+      "category": "software",
+      "tags": [
+        "Microsoft Project",
+        "Planning"
+      ],
+      "image": "assets/certs/mpa-microsoft-project.jpg",
+      "file": "assets/certs/mpa-microsoft-project.pdf",
+      "credentialId": "cert_4kkwjw6k"
+    },
+    {
+      "id": "mpa-microsoft-excel",
+      "title": "Microsoft Excel Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-04",
+      "category": "software",
+      "tags": [
+        "Excel",
+        "Data"
+      ],
+      "image": "assets/certs/mpa-microsoft-excel.jpg",
+      "file": "assets/certs/mpa-microsoft-excel.pdf",
+      "credentialId": "cert_j2wpsbbl"
+    },
+    {
+      "id": "mpa-pm-templates",
+      "title": "Project Management Templates",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-05",
+      "category": "business",
+      "tags": [
+        "Project management",
+        "Templates"
+      ],
+      "image": "assets/certs/mpa-pm-templates.jpg",
+      "file": "assets/certs/mpa-pm-templates.pdf",
+      "credentialId": "cert_9fpc8tgh"
+    },
+    {
+      "id": "mpa-scrum-product-owner",
+      "title": "Scrum Product Owner Certification Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-02",
+      "category": "business",
+      "tags": [
+        "Scrum",
+        "Agile",
+        "Product owner"
+      ],
+      "image": "assets/certs/mpa-scrum-product-owner.jpg",
+      "file": "assets/certs/mpa-scrum-product-owner.jpg",
+      "credentialId": "cert_2mg9pv4w"
+    },
+    {
+      "id": "mpa-scrum-master",
+      "title": "Scrum Master Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-02",
+      "category": "business",
+      "tags": [
+        "Scrum",
+        "Agile"
+      ],
+      "image": "assets/certs/mpa-scrum-master.jpg",
+      "file": "assets/certs/mpa-scrum-master.jpg",
+      "credentialId": "cert_2fjh80nt"
+    },
+    {
+      "id": "mpa-pmi-acp",
+      "title": "PMI-ACP Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023-06-02",
+      "category": "business",
+      "tags": [
+        "PMI-ACP",
+        "Agile"
+      ],
+      "image": "assets/certs/mpa-pmi-acp.jpg",
+      "file": "assets/certs/mpa-pmi-acp.jpg",
+      "credentialId": "cert_fxlzgr9l"
+    },
+    {
+      "id": "mpa-agile-scrum",
+      "title": "Agile Scrum Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023",
+      "category": "business",
+      "tags": [
+        "Scrum",
+        "Agile"
+      ],
+      "image": "assets/certs/mpa-agile-scrum.jpg",
+      "file": "assets/certs/mpa-agile-scrum.jpg",
+      "credentialId": "cert_980b1c7b"
+    },
+    {
+      "id": "mpa-pmp",
+      "title": "PMP Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023",
+      "category": "business",
+      "tags": [
+        "PMP",
+        "Project management"
+      ],
+      "image": "assets/certs/mpa-pmp.jpg",
+      "file": "assets/certs/mpa-pmp.jpg",
+      "credentialId": "cert_yfrjj1sz"
+    },
+    {
+      "id": "mpa-six-sigma",
+      "title": "Six Sigma Training",
+      "issuer": "Master of Project Academy",
+      "date": "2023",
+      "category": "business",
+      "tags": [
+        "Six Sigma",
+        "Process improvement"
+      ],
+      "image": "assets/certs/mpa-six-sigma.jpg",
+      "file": "assets/certs/mpa-six-sigma.jpg",
+      "credentialId": "cert_t15mv1wd"
+    },
+    {
+      "id": "queens-leech-fellowship",
+      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
+      "issuer": "Dunin-Deshpande Queen's Innovation Centre",
+      "date": "2021-08-30",
+      "category": "business",
+      "tags": [
+        "Entrepreneurship",
+        "Fellowship"
+      ],
+      "image": "assets/certs/queens-leech-fellowship.jpg",
+      "file": "assets/certs/queens-leech-fellowship.jpg",
+      "description": "Fellowship programme on entrepreneurship from the Dunin-Deshpande Queen's Innovation Centre."
+    },
+    {
+      "id": "bizskills-pitching-ideas",
+      "title": "Pitching Ideas and Business Concepts",
+      "issuer": "BizSkills Academy",
+      "date": "2021-07-25",
+      "category": "business",
+      "tags": [
+        "Pitching",
+        "Storytelling"
+      ],
+      "image": "assets/certs/bizskills-pitching-ideas.jpg",
+      "file": "assets/certs/bizskills-pitching-ideas.jpg",
+      "credentialId": "d7thststol",
+      "description": "Storytelling, structuring ideas and delivering a winning pitch presentation."
+    }
+  ]
+}
