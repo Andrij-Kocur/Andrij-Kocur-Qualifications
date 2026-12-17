@@ -28,7 +28,7 @@
   const fmtShort = (d) => { const p = parts(d); return p.d ? `${p.d} ${MONTHS[p.m - 1]}` : p.m ? MONTHS[p.m - 1] : String(p.y); };
 
   let DATA, CERTS, CATS;
-  const state = { field: "all", q: "", sort: "newest" };
+  const state = { field: "all", tag: "", q: "", sort: "newest" };
   const catOf = (id) => CATS.get(id) || { id, label: id, color: "#8a98a6" };
 
   /* ---------- state <-> URL ---------- */
@@ -36,12 +36,14 @@
     const p = new URLSearchParams(location.search);
     if (p.get("field") && (p.get("field") === "all" || CATS.has(p.get("field")))) state.field = p.get("field");
     if (p.get("q")) state.q = p.get("q");
+    if (p.get("tag")) state.tag = p.get("tag");
     if (["newest", "oldest", "title"].includes(p.get("sort"))) state.sort = p.get("sort");
   }
   function writeUrl() {
     const p = new URLSearchParams();
     if (state.field !== "all") p.set("field", state.field);
     if (state.q) p.set("q", state.q);
+    if (state.tag) p.set("tag", state.tag);
     if (state.sort !== "newest") p.set("sort", state.sort);
     const qs = p.toString();
     history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
@@ -106,12 +108,12 @@
           class: "pulse" + (cl.min > 60 ? " to-left" : ""),
           type: "button", "data-tip": tip, "aria-label": tip + (one ? ". Open" : `. Show ${cat.label}`),
           style: `left:${cl.min}%;width:calc(${cl.max - cl.min}% + .55rem)`,
-          onclick: () => { if (one) openModal(first); else { state.field = cat.id; update(); $("#list").scrollIntoView(); } },
+          onclick: () => { if (one) openModal(first); else { setField(cat.id); $("#list").scrollIntoView(); } },
         }));
       }
       const label = h("button", {
         class: "ch-label", type: "button", "data-cat": cat.id, "aria-pressed": "false",
-        onclick: () => { state.field = state.field === cat.id ? "all" : cat.id; update(); },
+        onclick: () => setField(state.field === cat.id ? "all" : cat.id),
       }, h("span", { class: "dot" }), cat.label, h("span", { class: "n" }, String(items.length)));
       box.append(h("div", { class: "channel", "data-cat": cat.id, style: `--cat:${cat.color}` }, label, track));
     }
@@ -132,15 +134,37 @@
 
   /* ---------- controls ---------- */
   function renderControls() {
-    const sel = $("#field");
-    sel.replaceChildren(h("option", { value: "all" }, `All fields (${CERTS.length})`));
-    for (const cat of CATS.values()) {
-      const n = CERTS.filter((c) => c.category === cat.id).length;
-      if (n) sel.append(h("option", { value: cat.id }, `${cat.label} (${n})`));
-    }
-    sel.addEventListener("change", () => { state.field = sel.value; update(); });
     $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; update(); });
     $("#q").addEventListener("input", (e) => { state.q = e.target.value; update(); });
+  }
+
+  function setField(f) { state.field = f; state.tag = ""; update(); }
+
+  function renderChips() {
+    const groups = $("#groups");
+    groups.replaceChildren(h("button", { class: "chip", type: "button", "aria-pressed": String(state.field === "all"), onclick: () => setField("all") },
+      "All", h("span", { class: "n" }, String(CERTS.length))));
+    const cats = [...CATS.values()];
+    for (const c of CERTS) if (!CATS.has(c.category) && !cats.some((x) => x.id === c.category)) cats.push(catOf(c.category));
+    for (const cat of cats) {
+      const n = CERTS.filter((c) => c.category === cat.id).length;
+      if (!n) continue;
+      groups.append(h("button", { class: "chip", type: "button", style: `--cat:${cat.color}`, "aria-pressed": String(state.field === cat.id),
+        onclick: () => setField(state.field === cat.id ? "all" : cat.id) },
+        h("span", { class: "dot" }), cat.label, h("span", { class: "n" }, String(n))));
+    }
+    // tags available within the current field (shared tags only when viewing everything)
+    const counts = new Map();
+    for (const c of CERTS) {
+      if (state.field !== "all" && c.category !== state.field) continue;
+      for (const t of c.tags || []) { const k = t.toLowerCase(); counts.set(k, { t: counts.get(k)?.t || t, n: (counts.get(k)?.n || 0) + 1 }); }
+    }
+    const min = state.field === "all" ? 2 : 1;
+    const list = [...counts.entries()].filter(([k, v]) => v.n >= min || k === state.tag.toLowerCase())
+      .sort((a, b) => b[1].n - a[1].n || a[1].t.localeCompare(b[1].t));
+    const box = $("#tags");
+    box.replaceChildren(...list.map(([k, v]) => h("button", { class: "chip small", type: "button", "aria-pressed": String(k === state.tag.toLowerCase()),
+      onclick: () => { state.tag = k === state.tag.toLowerCase() ? "" : v.t; update(); } }, v.t, h("span", { class: "n" }, String(v.n)))));
   }
 
   /* ---------- list ---------- */
@@ -148,6 +172,7 @@
     const q = state.q.trim().toLowerCase();
     let list = CERTS.filter((c) => {
       if (state.field !== "all" && c.category !== state.field) return false;
+      if (state.tag && !(c.tags || []).some((t) => t.toLowerCase() === state.tag.toLowerCase())) return false;
       if (!q) return true;
       const hay = [c.title, c.issuer, c.description || "", (c.tags || []).join(" "), catOf(c.category).label].join(" ").toLowerCase();
       return hay.includes(q);
@@ -170,7 +195,7 @@
         h("h3", {}, c.title),
         h("p", { class: "issuer" }, c.issuer),
         h("ul", { class: "tags" }, (c.tags || []).slice(0, 4).map((t) =>
-          h("li", {}, h("button", { type: "button", onclick: () => { state.q = t; $("#q").value = t; update(); } }, t))))),
+          h("li", {}, h("button", { type: "button", onclick: () => { state.tag = t; update(); } }, t))))),
       h("div", { class: "thumb" }, h("img", { src: c.image, alt: "", loading: "lazy" })));
     return li;
   }
@@ -179,8 +204,8 @@
     const list = filtered();
     const box = $("#entries");
     box.replaceChildren();
-    const active = state.field !== "all" || state.q.trim();
-    const clear = () => { state.field = "all"; state.q = ""; $("#q").value = ""; update(); };
+    const active = state.field !== "all" || state.q.trim() || state.tag;
+    const clear = () => { state.field = "all"; state.tag = ""; state.q = ""; $("#q").value = ""; update(); };
 
     const count = $("#count");
     count.replaceChildren(`Showing ${list.length} of ${CERTS.length} certificates`);
@@ -215,7 +240,7 @@
     $("#m-facts").replaceChildren(...facts.flatMap(([k, v]) => [h("dt", {}, k), h("dd", {}, v)]));
     $("#m-desc").textContent = c.description || "";
     $("#m-tags").replaceChildren(...(c.tags || []).map((t) => h("li", {}, h("button", { type: "button", onclick: () => {
-      $("#modal").close(); state.q = t; $("#q").value = t; update(); $("#list").scrollIntoView();
+      $("#modal").close(); state.field = "all"; state.tag = t; update(); $("#list").scrollIntoView();
     } }, t))));
     const dl = $("#m-dl");
     dl.href = c.file || c.image;
@@ -230,7 +255,7 @@
 
   /* ---------- run ---------- */
   function update() {
-    $("#field").value = state.field;
+    renderChips();
     $("#sort").value = state.sort;
     syncScope();
     renderList();

@@ -11,28 +11,23 @@
   },
   "categories": [
     {
-      "id": "engineering",
-      "label": "Engineering",
-      "color": "#f5c542"
-    },
-    {
       "id": "plc",
       "label": "PLC & Automation",
       "color": "#4cd6a8"
     },
     {
-      "id": "software",
-      "label": "Software",
-      "color": "#6aa9ff"
-    },
-    {
-      "id": "azure",
-      "label": "Azure & Cloud",
+      "id": "data",
+      "label": "Database, Server & Reporting",
       "color": "#20c4ff"
     },
     {
+      "id": "engineering",
+      "label": "Engineering",
+      "color": "#f5c542"
+    },
+    {
       "id": "business",
-      "label": "Business",
+      "label": "Business & Other",
       "color": "#ff7eb6"
     }
   ],
@@ -281,7 +276,7 @@
       "title": "Microsoft Project Training",
       "issuer": "Master of Project Academy",
       "date": "2023-06-05",
-      "category": "software",
+      "category": "business",
       "tags": [
         "Microsoft Project",
         "Planning"
@@ -295,7 +290,7 @@
       "title": "Microsoft Excel Training",
       "issuer": "Master of Project Academy",
       "date": "2023-06-04",
-      "category": "software",
+      "category": "business",
       "tags": [
         "Excel",
         "Data"
@@ -330,7 +325,7 @@
         "Product owner"
       ],
       "image": "assets/certs/mpa-scrum-product-owner.jpg",
-      "file": "assets/certs/mpa-scrum-product-owner.jpg",
+      "file": "assets/certs/mpa-scrum-product-owner.pdf",
       "credentialId": "cert_2mg9pv4w"
     },
     {
@@ -344,7 +339,7 @@
         "Agile"
       ],
       "image": "assets/certs/mpa-scrum-master.jpg",
-      "file": "assets/certs/mpa-scrum-master.jpg",
+      "file": "assets/certs/mpa-scrum-master.pdf",
       "credentialId": "cert_2fjh80nt"
     },
     {
@@ -358,7 +353,7 @@
         "Agile"
       ],
       "image": "assets/certs/mpa-pmi-acp.jpg",
-      "file": "assets/certs/mpa-pmi-acp.jpg",
+      "file": "assets/certs/mpa-pmi-acp.pdf",
       "credentialId": "cert_fxlzgr9l"
     },
     {
@@ -372,7 +367,7 @@
         "Agile"
       ],
       "image": "assets/certs/mpa-agile-scrum.jpg",
-      "file": "assets/certs/mpa-agile-scrum.jpg",
+      "file": "assets/certs/mpa-agile-scrum.pdf",
       "credentialId": "cert_980b1c7b"
     },
     {
@@ -386,7 +381,7 @@
         "Project management"
       ],
       "image": "assets/certs/mpa-pmp.jpg",
-      "file": "assets/certs/mpa-pmp.jpg",
+      "file": "assets/certs/mpa-pmp.pdf",
       "credentialId": "cert_yfrjj1sz"
     },
     {
@@ -400,7 +395,7 @@
         "Process improvement"
       ],
       "image": "assets/certs/mpa-six-sigma.jpg",
-      "file": "assets/certs/mpa-six-sigma.jpg",
+      "file": "assets/certs/mpa-six-sigma.pdf",
       "credentialId": "cert_t15mv1wd"
     },
     {
@@ -414,7 +409,7 @@
         "Fellowship"
       ],
       "image": "assets/certs/queens-leech-fellowship.jpg",
-      "file": "assets/certs/queens-leech-fellowship.jpg",
+      "file": "assets/certs/queens-leech-fellowship.pdf",
       "description": "Fellowship programme on entrepreneurship from the Dunin-Deshpande Queen's Innovation Centre."
     },
     {
@@ -428,7 +423,7 @@
         "Storytelling"
       ],
       "image": "assets/certs/bizskills-pitching-ideas.jpg",
-      "file": "assets/certs/bizskills-pitching-ideas.jpg",
+      "file": "assets/certs/bizskills-pitching-ideas.pdf",
       "credentialId": "d7thststol",
       "description": "Storytelling, structuring ideas and delivering a winning pitch presentation."
     }

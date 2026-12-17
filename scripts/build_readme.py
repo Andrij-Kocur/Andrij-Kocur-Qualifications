@@ -27,7 +27,7 @@ TEMPLATE = """# {name} · Certificates
 pip install -r scripts/requirements.txt
 python scripts/add_cert.py path/to/certificate.pdf \\
   --title "Certificate name" --issuer "Issuer" \\
-  --date 2026-03-14 --category plc --tags "Siemens,TIA Portal"
+  --date 2026-03-14 --category plc --tags "Siemens,TIA Portal"   # or: data, engineering, business
 git add -A && git commit -m "Add certificate" && git push
 ```
 

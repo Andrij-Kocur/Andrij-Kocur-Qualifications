@@ -3,11 +3,7 @@
 <!-- CERTS:START -->
 **Live site:** https://&lt;username&gt;.github.io/&lt;repository&gt;/
 
-26 certificates across 4 fields. Latest: FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026).
-
-### Engineering
-- BEng Electronic Engineering (20 May 2025)
-- FEKO 2018 Electromagnetic Simulation: Fundamentals (30 Jul 2019)
+26 certificates across 3 fields. Latest: FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026).
 
 ### PLC & Automation
 - FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026)
@@ -24,12 +20,14 @@
 - WinCC Unified: Introduction and General Notes (V20) (26 Nov 2025)
 - WinCC: Introduction to TIA Portal and HMI (26 Nov 2025)
 
-### Software
-- Microsoft Project Training (5 Jun 2023)
-- Microsoft Excel Training (4 Jun 2023)
+### Engineering
+- BEng Electronic Engineering (20 May 2025)
+- FEKO 2018 Electromagnetic Simulation: Fundamentals (30 Jul 2019)
 
-### Business
+### Business & Other
+- Microsoft Project Training (5 Jun 2023)
 - Project Management Templates (5 Jun 2023)
+- Microsoft Excel Training (4 Jun 2023)
 - Scrum Product Owner Certification Training (2 Jun 2023)
 - Scrum Master Training (2 Jun 2023)
 - PMI-ACP Training (2 Jun 2023)
