@@ -33,6 +33,54 @@
   ],
   "certificates": [
     {
+      "id": "udemy-70-462-dba",
+      "title": "70-462: SQL Server Database Administration (DBA)",
+      "issuer": "Udemy",
+      "date": "2024-11-05",
+      "category": "data",
+      "tags": [
+        "SQL Server",
+        "DBA",
+        "Administration"
+      ],
+      "image": "assets/certs/udemy-70-462-dba.jpg",
+      "file": "assets/certs/udemy-70-462-dba.png",
+      "duration": "10 h",
+      "description": "Instructors: Phillip Burton, I Do Data Limited."
+    },
+    {
+      "id": "udemy-70-461-tsql",
+      "title": "70-461, 761: Querying Microsoft SQL Server with Transact-SQL",
+      "issuer": "Udemy",
+      "date": "2024-10-15",
+      "category": "data",
+      "tags": [
+        "SQL Server",
+        "T-SQL",
+        "Queries"
+      ],
+      "image": "assets/certs/udemy-70-461-tsql.jpg",
+      "file": "assets/certs/udemy-70-461-tsql.jpeg",
+      "duration": "28.5 h",
+      "description": "Instructors: Phillip Burton, I Do Data Limited."
+    },
+    {
+      "id": "udemy-ssrs-2022",
+      "title": "Microsoft SQL Server Reporting Services (SSRS): 2022 Edition",
+      "issuer": "Udemy",
+      "date": "2024-08-20",
+      "category": "data",
+      "tags": [
+        "SQL Server",
+        "SSRS",
+        "Reporting"
+      ],
+      "image": "assets/certs/udemy-ssrs-2022.jpg",
+      "file": "assets/certs/udemy-ssrs-2022.png",
+      "duration": "5.5 h",
+      "description": "Instructors: Phillip Burton, I Do Data Limited."
+    },
+    {
       "id": "rau-factorytalk-view-me-panelview-plus",
       "title": "FactoryTalk View ME and PanelView Plus Programming (CCV204A)",
       "issuer": "Rockwell Automation University, School of Technology",

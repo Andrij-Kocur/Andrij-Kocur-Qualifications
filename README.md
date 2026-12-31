@@ -3,7 +3,7 @@
 <!-- CERTS:START -->
 **Live site:** https://&lt;username&gt;.github.io/&lt;repository&gt;/
 
-26 certificates across 3 fields. Latest: FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026).
+29 certificates across 4 fields. Latest: FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026).
 
 ### PLC & Automation
 - FactoryTalk View ME and PanelView Plus Programming (CCV204A) (29 Jan 2026)
@@ -19,6 +19,11 @@
 - TIA Safety: Basics (16 Dec 2025)
 - WinCC Unified: Introduction and General Notes (V20) (26 Nov 2025)
 - WinCC: Introduction to TIA Portal and HMI (26 Nov 2025)
+
+### Database, Server & Reporting
+- 70-462: SQL Server Database Administration (DBA) (5 Nov 2024)
+- 70-461, 761: Querying Microsoft SQL Server with Transact-SQL (15 Oct 2024)
+- Microsoft SQL Server Reporting Services (SSRS): 2022 Edition (20 Aug 2024)
 
 ### Engineering
 - BEng Electronic Engineering (20 May 2025)
